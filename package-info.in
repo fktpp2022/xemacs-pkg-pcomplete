@@ -1,0 +1,19 @@
+(pcomplete
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority medium
+   category CATEGORY
+   dump nil
+   description "Provides programmatic completion."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (pcomplete)
+   requires (REQUIRES)
+   type regular
+))
